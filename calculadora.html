@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+    <script src="index.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora</title>
+</head>
+<body>
+        <div class="calc_container">
+    <!-- Visor -->
+    <div class="visor_calc_container">
+        <input type="text" placeholder="0" id="resultado"/>
+    </div>
+
+    <!-- Linha 1 -->
+    <div class="butt_container">
+        <button class="butt_calc" onclick="allClear_calc()">C</button>
+        <button class="butt_calc" onclick="delete_calc()">⌫</button>
+        <button class="butt_calc" onclick="butt_num('*')">×</button>
+        <button class="butt_calc" onclick="butt_num('/')">÷</button>
+
+
+    <!-- Linha 2 -->
+
+        <button class="butt_num" onclick="butt_num('9')">9</button>
+        <button class="butt_num" onclick="butt_num('8')">8</button>
+        <button class="butt_num" onclick="butt_num('7')">7</button>
+        <button class="butt_calc" onclick="butt_num('-')">-</button>
+    
+
+    <!-- Linha 3 -->
+    
+        <button class="butt_num" onclick="butt_num('6')">6</button>
+        <button class="butt_num" onclick="butt_num('5')">5</button>
+        <button class="butt_num" onclick="butt_num('4')">4</button>
+        <button class="butt_calc" onclick="butt_num('+')">+</button>
+    
+
+    <!-- Linha 4 -->
+    
+        <button class="butt_num" onclick="butt_num('3')">3</button>
+        <button class="butt_num" onclick="butt_num('2')">2</button>
+        <button class="butt_num" onclick="butt_num('1')">1</button>
+        <button class="butt_calc equal" onclick="butt_calc()">=</button>
+    
+
+    <!-- Linha 5 -->
+    
+        <button class="butt_num zero" onclick="butt_num('0')">0</button>
+        <button class="butt_num" onclick="butt_num('.')">.</button>
+    </div>
+</div>
+
+
+</body>
+</html>
